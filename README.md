@@ -4,9 +4,14 @@ Uma aplicação desenvolvida para otimizar o fluxo de atendimento e a gestão no
 
 ## Funcionalidades
 
-* Questionário direcionado para coleta de dados dos pacientes.
-* Cálculo e direcionamento da estratificação de risco com base nos critérios da rede de saúde.
-* Interface focada na usabilidade para o fluxo de trabalho administrativo e clínico.
+* Questionário estruturado em 9 seções, com menu lateral que mostra o progresso do preenchimento.
+* Cálculo automático da pontuação e da estratificação de risco (baixo, médio e alto) com o serviço de destino sugerido.
+* Alerta crítico para encaminhamento imediato em casos de ideação suicida com planejamento ou tentativa recente.
+* Idade calculada a partir da data de nascimento e campos que aparecem apenas quando são necessários.
+* Revisão da triagem antes da emissão, com aviso de campos importantes em branco.
+* Emissão da ficha em PDF e limpeza automática do formulário após a emissão.
+* Funciona localmente no navegador: nenhum dado é enviado pela internet.
+* Layout responsivo para computador, tablet e celular.
 
 ## Tecnologias Utilizadas
 
